@@ -1,0 +1,8 @@
+{
+  "appId": "uk.co.batchandblend.vegimon",
+  "appName": "Batch & Blend: Vegimon",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}

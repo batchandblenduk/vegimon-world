@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Batch &amp; Blend: Vegimon</title>
+  <style>
+    html, body { margin: 0; padding: 0; width: 100%; height: 100%; background: #0f1a14; color: #eef7ea; font-family: monospace; overflow: hidden; }
+    #three-wrap { position: fixed; inset: 0; width: 100%; height: 100%; }
+    #cave-wrap { position: fixed; inset: 0; display: none; align-items: center; justify-content: center; background: #0a0e0c; z-index: 20; flex-direction: column; gap: 10px; }
+    #cave-wrap.active { display: flex; }
+    #hud { position: fixed; top: 10px; left: 10px; right: 10px; display: flex; justify-content: space-between; align-items: center; z-index: 10; pointer-events: none; }
+    .pill { background: rgba(15,26,20,0.85); border: 2px solid #e09f3e; border-radius: 999px; padding: 6px 14px; font-weight: bold; font-size: 12px; pointer-events: auto; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <div id="three-wrap"></div>
+  <div id="hud">
+    <div class="pill" id="zone-pill">HOME VILLAGE</div>
+    <button class="pill" id="btn-cave" style="color:#ffe3a8;">ENTER CAVE</button>
+  </div>
+  <div id="cave-wrap">
+    <div class="pill" id="cave-hud">GEMS: 0/5 · TORCH: 100%</div>
+    <canvas id="cave-canvas" width="544" height="352" style="max-width:95vw;border:3px solid #e09f3e;border-radius:8px;"></canvas>
+    <button class="pill" id="btn-cave-exit">EXIT CAVE (B)</button>
+  </div>
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
